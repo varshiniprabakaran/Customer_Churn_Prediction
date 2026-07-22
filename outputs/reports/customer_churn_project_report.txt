@@ -1,0 +1,45 @@
+====================================================
+CUSTOMER CHURN PREDICTION PROJECT REPORT
+====================================================
+
+Project Name:
+Customer Churn Prediction using Logistic Regression
+
+Objective:
+To predict whether a customer is likely to leave (churn) or stay using Machine Learning.
+
+Dataset:
+Telco Customer Churn Dataset
+
+Machine Learning Algorithm:
+Logistic Regression
+
+Model Accuracy:
+79.03%
+
+Evaluation Methods:
+- Accuracy Score
+- Confusion Matrix
+- Classification Report
+
+Business Insights:
+- Customers with month-to-month contracts are more likely to churn.
+- Customers with higher monthly charges have a higher chance of leaving.
+- Long-term customers are less likely to churn.
+- The model helps identify customers at risk of churn.
+
+Future Improvements:
+- Use Random Forest or XGBoost.
+- Perform Hyperparameter Tuning.
+- Handle class imbalance.
+- Deploy using Streamlit or Flask.
+
+Project Status:
+Completed Successfully
+
+Created By:
+Vasi
+
+====================================================
+END OF REPORT
+====================================================
